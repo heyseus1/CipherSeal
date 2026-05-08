@@ -1,0 +1,25 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# Xcode
+DerivedData/
+*.xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# macOS
+.DS_Store
+
+# Environment / secrets
+.env
+*.key
+*.pem
+*.p12
+*.mobileprovision
+
+# Generated encrypted/decrypted test files
+*.mmcrypt
+*.decrypted
